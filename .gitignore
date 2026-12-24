@@ -1,5 +1,4 @@
 .phpunit.result.cache
-composer.lock
 config.inc.php
 vendor/
 
