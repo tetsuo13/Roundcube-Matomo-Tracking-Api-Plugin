@@ -23,12 +23,6 @@
         "issues": "https://github.com/tetsuo13/Roundcube-Matomo-Tracking-Api-Plugin/issues",
         "source": "https://github.com/tetsuo13/Roundcube-Matomo-Tracking-Api-Plugin"
     },
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://plugins.roundcube.net"
-        }
-    ],
     "require": {
         "matomo/matomo-php-tracker": "^4.0",
         "roundcube/plugin-installer": "^0.3"
