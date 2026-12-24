@@ -606,7 +606,6 @@ final class MatomoTrackingApiTest extends TestCase
         $reflection = new \ReflectionClass($plugin);
 
         $method = $reflection->getMethod('trimUrlForTracking');
-        $method->setAccessible(true);
 
         $actual = $method->invoke($plugin, $actualUrl);
 
